@@ -26,6 +26,11 @@ public class MainStringMethods {
 
         int count = findChar("hello world", ' ');
         System.out.println("Count = " + count);
+        res = isPalindrome("level");
+        if (res == true)
+        System.out.println("Palindrome");
+        else
+        System.out.println((" not Palindrome"));
 
     }
 
@@ -39,6 +44,9 @@ public class MainStringMethods {
         }
         return true;
     }
+
+
+
 
 
 
@@ -66,3 +74,22 @@ public class MainStringMethods {
 
     }
 }
+/*
+HW6
+public static void printCharIndex(String str, char sym)
+str = "hello world" sum = 'l'
+output
+2 3 9
+
+
+try  isPalindrome
+
+3.Advance
+substring_index(str a, str b)
+
+public static int substringIndex (String s ,String sub)
+return 3 if not exist return -1
+
+
+
+ */
